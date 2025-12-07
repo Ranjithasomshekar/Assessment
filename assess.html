@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simplotel Assessment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .wrapper {
+            background: linear-gradient(135deg, #a8c0ff 0%, #d6e4ff 40%, #e3d7ff 80%, #f5e9ff 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background-color: #4b6cb7;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav {
+            list-style: none;
+            display: flex;
+            gap: 100px;
+            font-weight: bold;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .menu-btn {
+            cursor: pointer;
+            margin-left: 50px;
+        }
+
+        .hero {
+            display: flex;
+            background-color: #8bb4ff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+
+        .hero-text {
+            flex: 1;
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: linear-gradient(to right, #eef4ff, #f5efff);
+        }
+
+        .hero-text h1 {
+            font-size: 3em;
+            margin-top: 0;
+        }
+
+        .hero-text p {
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #4b6cb7;
+            color: white;
+            padding: 10px 25px;
+            width: fit-content;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-img {
+            flex: 1;
+        }
+
+        .hero-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 20px;
+            padding: 40px 0;
+        }
+
+        .grid {
+            flex: 3;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            padding: 20px;
+        }
+
+        .grid img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .tall {
+            grid-row: span 2;
+        }
+
+        .promo {
+            flex: 7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #6a5acd;
+            color: white;
+            padding: 30px;
+            max-width: 400px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .card h2 {
+            margin: 10px 0 20px;
+        }
+
+        .link {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .link span {
+            margin-right: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .hero,
+            .gallery {
+                flex-direction: column;
+            }
+
+            .grid {
+                grid-template-columns: 1fr 1fr;
+                padding: 0;
+            }
+
+            .tall {
+                grid-row: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="container">
+
+            <header class="header">
+                <nav>
+                    <ul class="nav">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Order</a></li>
+                        <li><a href="#">Food</a></li>
+                        <li><a href="#">Restaurant</a></li>
+                        <li><a href="#">Testimonials</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="menu-btn">
+                    <img src="menu-bar.png" height="25" width="25" alt="menu">
+                </div>
+            </header>
+
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>LOREM IPSUM</h1>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.Vivamus id est vitae dolor rhoncus tristique.
+                        Maecenas metus quam, rhoncus euismod lorem in, sollicitudin viverra eros. Donec dictum luctus quam ut tristique.Curabitur nec faucibus purus.
+                        Sed pulvinar, massa ac porta viverra.
+                    </p>
+                    <button class="btn">Click Me</button>
+                </div>
+
+                <div class="hero-img">
+                    <img src="burger.jpg" alt="Burger and Fries">
+                </div>
+            </section>
+
+            <section class="gallery">
+                <div class="grid">
+                    <img src="pexels-rachel-claire-6752433.jpg" alt="">
+                    <img class="tall" src="pexels-mister-mister-3434523.jpg" alt="">
+                    <img src="pexels-eva-bronzini-6141651.jpg" alt="">
+                </div>
+
+                <div class="promo">
+                    <div class="card">
+                        <small>LOREM IPSUM</small>
+                        <h2>LOREM IPSUM SET ADEMIR</h2>
+                        <a href="#" class="link">
+                            <span>Click</span>
+                            <img src="icons8-arrow-30.png" alt="arrow">
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
